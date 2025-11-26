@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    
+    <!-- Quiz Screen -->
+    <string name="question_number">Question %1$d of %2$d</string>
+    <string name="skip_question">Skip</string>
+    <string name="loading_questions">Loading Questions…</string>
+    <string name="error_loading">Failed to load questions. Please try again.</string>
+    <string name="retry">Retry</string>
+    <string name="streak_badge">🔥 Streak: %1$d</string>
+    <string name="streak_achieved">🔥 3-Streak!</string>
+    <string name="correct_answer">✓ Correct!</string>
+    <string name="wrong_answer">✗ Wrong Answer</string>
+    
+    <!-- Results Screen -->
+    <string name="quiz_complete">Quiz Complete!</string>
+    <string name="your_score">Your Score</string>
+    <string name="score_format">%1$d / %2$d</string>
+    <string name="correct_answers">Correct Answers</string>
+    <string name="skipped_questions">Skipped Questions</string>
+    <string name="longest_streak">Longest Streak</string>
+    <string name="restart_quiz">Restart Quiz</string>
+    <string name="exit">Exit</string>
+    <string name="excellent_job">Excellent Job!</string>
+    <string name="great_work">Great Work!</string>
+    <string name="good_effort">Good Effort!</string>
+    <string name="keep_practicing">Keep Practicing!</string>
+</resources>
