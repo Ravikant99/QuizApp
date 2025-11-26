@@ -11,7 +11,10 @@ A modern Android Quiz Application built with Kotlin, implementing MVVM architect
   <img src="https://github.com/user-attachments/assets/88ca0353-c7ea-4c4a-9fa0-7df0f3cec1e0" width="30%" />
 </p>
 
-
+## App Video Demo and Apk Link 
+```bash
+    https://drive.google.com/drive/folders/1lZK5DX6po9XP3SztP-4lROWP7oj7Tn1I?usp=sharing
+```
 
 
 ## Prerequisites
@@ -26,7 +29,7 @@ A modern Android Quiz Application built with Kotlin, implementing MVVM architect
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/QuizApp.git
+   git clone https://github.com/Ravikant99/QuizApp.git
    cd QuizApp
    ```
 
@@ -449,6 +452,7 @@ QuizApp/
 **RaviKant Sharma**
 - GitHub: [@Ravikant99](https://github.com/ravikant99)
 - Email: post2ravikant@gmail.com
+
 
 
 
